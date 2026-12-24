@@ -11,4 +11,18 @@ f10: .ytp-cards-button,.ytp-cards-teaser
 f11: .ytp-ce-element-show
 f12: .ytp-ce-element-show
 f13: #contents.ytd-rich-grid-renderer{--ytd-rich-grid-items-per-row: var(--ytd-rich-grid-slim-items-per-row);}
-
+f14: Downloads Youtube
+f15: 1 ▶ Yt1s
+f16: https://yt1s.biz
+f17: 2 ▶ Loader
+f18: https://loader.fo
+f19: 3 ▶ X2mate
+f20: https://x2mate.com.co
+f21: 4 ▶ GreenConvert
+f22: https://greenconvert.net
+f23: 5 ▶ Y2meta
+f24: https://y2meta.net
+f25: 6 ▶ SaveFrom
+f26: https://savefrom.net
+f27: 7 ▶ Downloaderto
+f28: https://downloaderto.com
